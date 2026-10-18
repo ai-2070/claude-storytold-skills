@@ -55,7 +55,7 @@ creative task.
 
 Claude loads a skill when a task matches its description. You can also invoke one directly, e.g.
 `/storytold:vectorcraft`. Every session pays about 2.3k tokens for the skill list. A skill's full instructions
-(about 1.6k–10k tokens) load only when that skill is used. Each app skill has a `references/` folder with the
+(about 1.6k–11k tokens) load only when that skill is used. Each app skill has a `references/` folder with the
 app's full command, effect or function catalog, generated from the live MCP server. Claude greps those files
 rather than reading them whole.
 
@@ -95,8 +95,8 @@ Every recipe marked **(tested)** was run against the released apps through their
 outputs were checked by rendering and looking at them, by reading values back, or by measuring them with
 ffprobe or ffmpeg. The versions tested were:
 
-vectorcraft 0.11.0 · photocraft 0.9.0 · lightcraft 0.8.0 · effectcraft 0.10.0 · filmcraft 0.8.0 · designcraft 0.8.0 ·
-pdfcraft 0.8.0 · wordcraft 0.7.0 · gridcraft 0.7.0 · deckcraft 0.7.0 · soundcraft 0.7.0 · cadcraft 0.7.0 · figcraft 0.6.0
+vectorcraft 0.13.1 · photocraft 0.10.0 · lightcraft 0.9.1 · effectcraft 0.11.1 · filmcraft 0.9.0 · designcraft 0.9.0 ·
+pdfcraft 0.9.0 · wordcraft 0.8.0 · gridcraft 0.8.0 · deckcraft 0.8.0 · soundcraft 0.8.0 · cadcraft 0.8.0 · figcraft 0.7.0
 
 Bugs and quirks found along the way, with their exact error text, are in each skill's **Pitfalls** section.
 Each skill also says what wasn't tested.
